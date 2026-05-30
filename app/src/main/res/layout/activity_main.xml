@@ -1,19 +1,35 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/main"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".MainActivity">
+    android:orientation="vertical"
+    android:padding="16dp">
 
     <TextView
+        android:id="@+id/textViewWelcome"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Hello World!"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        android:text="Ciao, Utente!"
+        android:textSize="20sp"
+        android:layout_marginBottom="16dp"/>
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+    <Button
+        android:id="@+id/buttonNewNote"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Crea Nuova Nota"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/buttonSearchWeb"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cerca spunti di scrittura sul Web"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/buttonShareApp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Consiglia l'app a un amico" />
+</LinearLayout>
